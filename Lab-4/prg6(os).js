@@ -1,0 +1,5 @@
+const os = require('os')
+console.log("OS Name : ",os.type())
+console.log("Released Verson Name : ",os.version())
+console.log("Platform : ",os.platform())
+console.log("Architecture : ",os.arch())

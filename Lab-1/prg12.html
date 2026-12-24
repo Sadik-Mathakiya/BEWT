@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regx </title>
+</head>
+
+<body>
+
+    <h1>form</h1>
+    <form>
+        <table>
+            <tr>
+                <td><label for="fn">username</label></td>
+                <td><input type="text " placeholder="enter username" id="fn"> </td>
+                <td><span id="fnval"></span></td>
+
+            </tr>
+            <tr>
+                <td><label for="mn">Mobile NO:</label></td>
+                <td><input type="tel" id="mn" placeholder="enter your mobile no."></td>
+                <td><span id="mnval"></span></td>
+            </tr>
+        </table>
+    </form>
+    <button onclick="submit()">SUBMIT</button>
+    <script>
+        n = /^[a-zA-Z]+$/;
+        mb = /^\d{10}$/;
+
+
+
+        function submit() {
+
+            fname = document.getElementById("fn").value
+            mobile = document.getElementById("mn").value
+            let valid = true;
+            document.getElementById("fnval").innerHTML = "";
+            document.getElementById("mnval").innerHTML = "";
+
+            if (!n.test(fname)) {
+                document.getElementById("fnval").innerHTML = "inavalid name!";
+
+                valid = false;
+            }
+            if (!mb.test(mobile)) {
+                document.getElementById("mnval").innerHTML = "inavalid mobile number!";
+
+            }
+            if (valid) {
+                alert("submited !")
+                document.getElementById("fnval").innerHTML = "";
+                document.getElementById("mnval").innerHTML = "";
+                document.getElementById("fn").value = ""
+                document.getElementById("mn").value = ""
+            }
+        }
+
+    </script>
+
+</body>
+
+</html>

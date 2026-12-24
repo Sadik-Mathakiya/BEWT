@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let a=parseInt(prompt("enter first number"))
+        let b=parseInt(prompt("enter second number"))
+       document.write("sum is "+ numberoper(a,b,sum))
+       document.write("diff is "+ numberoper(a,b,diff))
+        function numberoper(a,b,collback){
+            return collback(a,b)
+        }
+        function sum(a,b){
+            return a+b;
+        }
+        function diff(a,b){
+            return a-b;
+        }
+    </script>
+</body>
+</html>

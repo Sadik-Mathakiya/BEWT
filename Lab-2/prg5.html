@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const array1=[10,11,12,13,14,15]
+        const array2=[5,6,7,8,9]
+        const combine=[...array2,...array1]
+        const copy=[...array2]
+        document.write("combined array")
+                document.write("</br>")
+                
+console.log(copy)
+        for (const i of combine) {
+            document.write(i)
+                    document.write("</br>")
+
+        }
+        document.write("copy array")
+                document.write("</br>")
+
+        for (const j of copy) {
+            document.write(j)
+                    document.write("</br>")
+
+        }
+    </script>
+</body>
+</html>

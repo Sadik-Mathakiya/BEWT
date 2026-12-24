@@ -1,0 +1,7 @@
+const os = require('os')
+const logUser = os.userInfo()
+console.log("Username: ",logUser.username)
+console.log("UID: ",logUser.uid)
+console.log("Homedir: ",logUser.homedir)
+console.log("shell: ",logUser.shell)
+console.log("GID : ",logUser.gid)

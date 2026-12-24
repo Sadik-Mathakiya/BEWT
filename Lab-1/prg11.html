@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    
+</head>
+<body >
+    
+    <h1>performe Event</h1>
+    <button id="btn">Click button or  cliked Mouse keys</button>
+    <p id="msg"></p>
+
+     <h1>performe Event</h1>
+    <button id="btn1">Click button or  cliked keybord keys</button>
+    <p id="msg1"></p>
+
+    <script>
+        const btn=document.getElementById("btn")
+        const msg=document.getElementById("msg")
+
+        btn.addEventListener("click",()=>{
+            msg.innerHTML="Mouase cliked"
+        })
+         btn.addEventListener("dblclick",()=>{
+            msg.innerHTML="Mouase double cliked"
+        })
+        btn.addEventListener("mousedown",()=>{
+            msg.innerHTML="Mouase down"
+        })
+        
+
+        const btn1=document.getElementById("btn1")
+        const msg1=document.getElementById("msg1")
+
+        btn1.addEventListener("keydown",(e)=>{
+            msg1.innerHTML="keydown "+e.key;
+        })
+         btn1.addEventListener("keypress",(e)=>{
+            msg1.innerHTML="keypress "+e.key;
+        })
+        btn1.addEventListener("keyup",(e)=>{
+            msg1.innerHTML="keyup "+e.key;
+        })
+
+    </script>
+</body>
+</html>

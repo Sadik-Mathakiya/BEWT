@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+       const student={
+        name:"Sadik",
+        city:"Wankaner",
+        age:19
+       }
+       for (const key in student) {
+        if (!Object.hasOwn(student, key)) continue;
+        
+        const element = student[key];
+        document.write("key:"+key)
+                document.write("</br>")
+
+        document.write("value:"+element)
+                document.write("</br>")
+
+        
+       }
+    </script>
+</body>
+</html>
